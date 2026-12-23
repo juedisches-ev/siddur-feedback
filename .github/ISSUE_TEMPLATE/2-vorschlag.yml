@@ -1,0 +1,19 @@
+name: Vorschlag machen
+description: Eine Idee oder ein Wunsch für die App.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "**Alles hier ist öffentlich.** Bitte keine Telefonnummern, E-Mail-Adressen oder Namen anderer angeben."
+  - type: textarea
+    id: anlass
+    attributes:
+      label: Was fehlt dir oder stört dich?
+      description: Beschreib gern eine Situation, in der es dir aufgefallen ist.
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Wie könnte es besser sein?
+      description: Eine Skizze oder ein Screenshot hilft, ist aber nicht nötig.
