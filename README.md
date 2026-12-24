@@ -2,7 +2,7 @@
 
 Hier kannst du Fehler in der Siddur-App von Jüdisches e.V. melden, Vorschläge machen und bei offenen Fragen mitreden. Dieses Repository enthält keinen Code.
 
-**[Fehler melden](../../issues/new?template=1-fehler.yml)** · **[Vorschlag machen](../../issues/new?template=2-vorschlag.yml)** · **[Übersicht](https://github.com/orgs/juedisches-ev/projects/2)**
+**[Fehler melden](../../issues/new?template=1-fehler.yml)** · **[Vorschlag machen](../../issues/new?template=2-vorschlag.yml)** · **[Übersicht](https://github.com/orgs/juedisches-ev/projects/2)** · **[Was die App kann](FUNKTIONEN.md)**
 
 **So redest du bei offenen Fragen mit**
 
